@@ -4,7 +4,7 @@
 * `height` read+write. Returns and sets the height of the sprite.
 * `colorMode` read-only. Returns the sprite's ColorMode.
 * `selection` placeholder. Do not use.
-* `palette` read-only. Returns the sprite's palette.
+* `palette` read-only. Returns the sprite's [palette](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Palette).
 * `layer (layerNumber)` allows you to access a given layer.
   * Argument: `layerNumber`, The number of they layer, starting with zero from the bottom.
   * Returns: a Layer object or null if invalid.

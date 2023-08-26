@@ -2,7 +2,7 @@
 
 * `activeLayerNumber` read-only. Returns the number of the current [layer](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Layer).
 
-* `activeImage` read-only, can be null. Returns the current layer/frame's image.
+* `activeImage` read-only, can be null. Returns the current layer/frame's [image](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Image).
 
 * `activeSprite` read-only. Returns the currently active [Sprite](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Sprite).
 

@@ -2,7 +2,7 @@
 * `filename` read-only. Returns the file name of the sprite.
 * `width` read+write. Returns and sets the width of the sprite.
 * `height` read+write. Returns and sets the height of the sprite.
-* `colorMode` read-only. Returns the sprite's ColorMode.
+* `colorMode` read-only. Returns the sprite's [ColorMode](https://github.com/firstmiddlelast/libresprite-extensions/wiki/ColorMode).
 * `selection` placeholder. Do not use.
 * `palette` read-only. Returns the sprite's [palette](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Palette).
 * `layer (layerNumber)` allows you to access a given layer.

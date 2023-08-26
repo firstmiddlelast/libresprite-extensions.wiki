@@ -18,7 +18,7 @@
 
 * `celCount`, read-only. Returns the number of cels.
 
-* `cel (index)` retrieves a Cel
+* `cel (index)` retrieves a [Cel](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Cel)
   * Argument: `index` The number of the Cel
-  * Returns: A Cel object or null if an invalid index is passed
+  * Returns: A [Cel](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Cel) object or null if an invalid index is passed
 

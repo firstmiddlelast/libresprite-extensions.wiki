@@ -1,1 +1,1 @@
-Welcome to the libresprite-extensions wiki!
+Welcome to the libresprite-extensions wiki! It contains scripting documentation gathered from the LibreSprite source code at https://github.com/LibreSprite/LibreSprite/tree/master/src/app/script/api. Start by visiting the [App](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Home/) object. 

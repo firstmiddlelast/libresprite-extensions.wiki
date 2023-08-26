@@ -1,3 +1,5 @@
+* `app` Global application object. 
+
 * `activeFrameNumber` read-only. Returns the number of the currently active animation frame.
 
 * `activeLayerNumber` read-only. Returns the number of the current [layer](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Layer).

@@ -4,7 +4,7 @@
 
 * `activeImage` read-only, can be null. Returns the current layer/frame's image.
 
-* `activeSprite` read-only. Returns the currently active Sprite.
+* `activeSprite` read-only. Returns the currently active [Sprite](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Sprite).
 
 * `activeDocument` read-only. Returns the currently active Document.
 

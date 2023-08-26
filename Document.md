@@ -1,0 +1,1 @@
+* `sprite` read-only. Returns the current Sprite. 

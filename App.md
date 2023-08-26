@@ -13,3 +13,5 @@
 * `pixelColor` read-only. Returns an [object](https://github.com/firstmiddlelast/libresprite-extensions/wiki/PixelColor) with functions for color conversion.
 
 * `version` read-only. Returns LibreSprite's current version as a string.
+
+* `documentation ()` Prints the app documentation on the console (on Windows, this shows only if you have launched LibreSprite from the command line)

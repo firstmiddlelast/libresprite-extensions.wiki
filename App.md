@@ -14,4 +14,4 @@
 
 * `version` read-only. Returns LibreSprite's current version as a string.
 
-* `documentation ()` Prints the app documentation on the console (on Windows, this shows only if you have launched LibreSprite from the command line)
+* `documentation ()` Prints all the documentation on the console (on Windows, this shows only if you have launched LibreSprite from the command line)

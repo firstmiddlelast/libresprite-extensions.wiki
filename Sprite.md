@@ -25,7 +25,7 @@
 
 * `saveAs (fileName, asCopy)` saves the sprite.
   * Argument: `fileName`, String. The new name of the file
-  * Argument: `asCopy`, If true, the file is saved as a copy. Requires fileName to be specified.
+  * Argument: `asCopy`, If true, the file is saved as a copy. Requires `fileName` to be specified.
 
 * `loadPalette (fileName)` loads a palette file.
   * Argument: `fileName`, The name of the palette file to load

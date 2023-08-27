@@ -7,7 +7,7 @@
 * `palette` read-only. Returns the sprite's [palette](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Palette).
 * `layer (layerNumber)` allows you to access a given layer.
   * Argument: `layerNumber`, The number of they layer, starting with zero from the bottom.
-  * Returns: a Layer object or null if invalid.
+  * Returns: a [Layer](https://github.com/firstmiddlelast/libresprite-extensions/wiki/Layer) object or null if invalid.
 
 * `commit ()` commits the current transaction.
 
